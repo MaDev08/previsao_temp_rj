@@ -1,6 +1,3 @@
-Salve o conteúdo abaixo como `README.md` na pasta do projeto:
-
-```markdown
 <div align="center">
 
   <h1>🌡️ Previsão de Temperatura no Rio de Janeiro</h1>
@@ -195,4 +192,3 @@ Abra o notebook:
 <p align="center">
   <sub>Projeto de estudo · análise, treinamento e validação de um modelo de previsão</sub>
 </p>
-```
